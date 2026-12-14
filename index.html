@@ -187,12 +187,12 @@ body{margin:0;background:#10162f}
 .art .dots{stroke-dasharray:1 8;stroke-width:2.2}
 .art .txt{fill:var(--acc);font-family:'Newsreader',Georgia,serif;font-size:34px}
 .art .fb{transform-box:fill-box;transform-origin:center;transition:transform 1.1s cubic-bezier(.2,.7,.2,1),opacity .8s}
-.ex-1 .plate:hover .scrib{opacity:.28;transform:rotate(-8deg) scale(.92)}
-.ex-1 .plate:hover .clean{transform:scale(1.14)}
+.ex-1 .plate:hover .db-prompt{transform:translateX(8px)}
+.ex-1 .plate:hover .db-hit{transform:scale(1.12)}
 .ex-2 .caret{animation:blink 1.1s steps(1) infinite}
 .ex-2 .plate:hover .para{transform:translateX(6px)}
-.ex-3 .win{stroke-dasharray:240;stroke-dashoffset:0}
-.ex-3 .plate:hover .win{animation:draw 1.1s cubic-bezier(.6,0,.3,1)}
+.ex-3 .plate:hover .scrib{opacity:.28;transform:rotate(-8deg) scale(.92)}
+.ex-3 .plate:hover .clean{transform:scale(1.14)}
 .ex-4 .ring{opacity:0}
 .ex-4 .plate:hover .ring{animation:ring 1.8s cubic-bezier(.2,.7,.2,1) infinite}
 .ex-5 .plate:hover .back{transform:translate(14px,-12px)}
@@ -382,20 +382,35 @@ body{margin:0;background:#10162f}
 <div class="exhibits">
 
 <article class="ex ex-1">
-<a class="plate pl-oat" href="https://superlative-bombolone-5da5d2.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="ELI5 AI Summaries — open live demo">
+<a class="plate pl-oat" href="https://github.com/JiteshDhalwani/AskDB" target="_blank" rel="noopener noreferrer" aria-label="AskDB — open on GitHub">
 <svg class="art" viewBox="0 0 400 300" aria-hidden="true" focusable="false">
-<g class="fb scrib"><path class="ln" d="M139 138 Q132 124 141 120 Q150 117 149 112 Q148 107 141 107 Q134 107 138 101 Q142 94 147 98 Q153 101 161 108 Q170 114 167 127 Q165 140 158 147 Q152 154 148 165 Q144 176 134 175 Q123 173 120 160 Q117 147 125 141 Q132 136 139 134 Q147 132 150 128 Q153 124 143 122 Q132 121 125 118 Q118 116 124 113 Q129 109 127 105 Q124 102 118 100 Q111 99 107 98 Q103 97 98 106 Q94 114 90 117 Q86 121 85 128 Q85 136 78 142 Q72 148 66 146 Q59 144 54 148 Q49 152 47 158 Q44 163 45 159 Q46 155 47 153 Q48 150 56 145 Q65 139 64 137 Q63 135 62 138 Q60 140 65 134 Q69 128 69 131 Q68 133 68 132 Q67 130 66 126 Q66 122 64 132 Q63 142 63 150 Q63 158 71 163 Q79 168 88 177 Q96 185 94 187 Q93 189 98 192 Q103 196 116 195 Q129 193 135 182 Q142 170 148 175 Q154 179 157 186 Q160 193 160 195 Q160 198 150 202 Q140 207 138 213 Q135 219 128 220 Q121 221 113 218 Q104 215 99 204 Q94 193 106 183 Q118 172 113 165 Q107 157 117 153 Q127 148 125 139 Q124 130 131 126 Q138 122 128 121 Q117 120 120 112 Q122 104 133 104 Q144 104 148 115 Q152 127 161 131 Q171 136 176 138 Q182 140 179 132 Q176 124 182 125 Q187 126 191 123 Q194 120 182 113 Q170 107 157 114"></path></g>
-<line class="ln dots" x1="212" y1="158" x2="258" y2="158"></line>
-<circle class="accf fb clean" cx="306" cy="158" r="40"></circle>
+<g class="fb db-prompt">
+<rect class="ln dim" x="48" y="114" width="118" height="72" rx="8"></rect>
+<path class="ln dim" d="M72 186 L64 202 L86 186"></path>
+<line class="ln th" x1="66" y1="140" x2="144" y2="140"></line>
+<line class="ln" x1="66" y1="158" x2="122" y2="158"></line>
+<line class="ln acc th" x1="130" y1="152" x2="130" y2="164"></line>
+</g>
+<line class="ln dots" x1="180" y1="150" x2="218" y2="150"></line>
+<g>
+<ellipse class="ln" cx="290" cy="86" rx="58" ry="18"></ellipse>
+<path class="ln" d="M232 86 V128 C232 138 258 146 290 146 C322 146 348 138 348 128 V86"></path>
+<path class="ln" d="M232 128 V170 C232 180 258 188 290 188 C322 188 348 180 348 170 V128"></path>
+<path class="ln" d="M232 170 V212 C232 222 258 230 290 230 C322 230 348 222 348 212 V170"></path>
+<g class="fb db-hit">
+<path class="ln acc th" d="M278 158 L292 167 L278 176"></path>
+<circle class="accf" cx="308" cy="167" r="4"></circle>
+</g>
+</g>
 </svg>
 <span class="fig">Fig. 01</span>
-<span class="go">Live demo ↗</span>
+<span class="go">GitHub ↗</span>
 </a>
 <div class="placard">
-<p class="cat"><span>No. 01</span><span class="sep"></span><span>AI Tool</span></p>
-<h3 class="ptitle serif">ELI5 AI Summaries</h3>
-<p class="desc">Explains complex topics in simple terms, using AI models.</p>
-<div class="links"><a class="ulink" href="https://github.com/JiteshDhalwani/ELI5-AI-Summaries" target="_blank" rel="noopener noreferrer" aria-label="ELI5 AI Summaries on GitHub">GitHub ↗</a><a class="ulink" href="https://superlative-bombolone-5da5d2.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="ELI5 AI Summaries live demo">Live demo ↗</a></div>
+<p class="cat"><span>No. 01</span><span class="sep"></span><span>AI · Backend</span></p>
+<h3 class="ptitle serif">AskDB</h3>
+<p class="desc">Self-correcting NL-to-SQL copilot built with Django, LangGraph, pgvector and Redis, with read-only SQL guardrails.</p>
+<div class="links"><a class="ulink" href="https://github.com/JiteshDhalwani/AskDB" target="_blank" rel="noopener noreferrer" aria-label="AskDB on GitHub">GitHub ↗</a></div>
 </div>
 </article>
 
@@ -430,28 +445,20 @@ body{margin:0;background:#10162f}
 <div class="trio">
 
 <article class="ex ex-3">
-<a class="plate pl-clay" href="https://jazzy-blancmange-dae8dd.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Tic Tac Toe — open live demo">
+<a class="plate pl-clay" href="https://superlative-bombolone-5da5d2.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="ELI5 AI Summaries — open live demo">
 <svg class="art" viewBox="0 0 400 300" aria-hidden="true" focusable="false">
-<line class="ln" x1="170" y1="60" x2="170" y2="240"></line>
-<line class="ln" x1="230" y1="60" x2="230" y2="240"></line>
-<line class="ln" x1="110" y1="120" x2="290" y2="120"></line>
-<line class="ln" x1="110" y1="180" x2="290" y2="180"></line>
-<path class="ln th" d="M126 76 L154 104 M154 76 L126 104"></path>
-<path class="ln th" d="M186 136 L214 164 M214 136 L186 164"></path>
-<path class="ln th" d="M246 196 L274 224 M274 196 L246 224"></path>
-<circle class="ln th acc" cx="260" cy="90" r="15"></circle>
-<circle class="ln th acc" cx="140" cy="150" r="15"></circle>
-<circle class="ln th acc" cx="200" cy="210" r="15"></circle>
-<line class="ln th win" x1="116" y1="66" x2="284" y2="234"></line>
+<g class="fb scrib"><path class="ln" d="M139 138 Q132 124 141 120 Q150 117 149 112 Q148 107 141 107 Q134 107 138 101 Q142 94 147 98 Q153 101 161 108 Q170 114 167 127 Q165 140 158 147 Q152 154 148 165 Q144 176 134 175 Q123 173 120 160 Q117 147 125 141 Q132 136 139 134 Q147 132 150 128 Q153 124 143 122 Q132 121 125 118 Q118 116 124 113 Q129 109 127 105 Q124 102 118 100 Q111 99 107 98 Q103 97 98 106 Q94 114 90 117 Q86 121 85 128 Q85 136 78 142 Q72 148 66 146 Q59 144 54 148 Q49 152 47 158 Q44 163 45 159 Q46 155 47 153 Q48 150 56 145 Q65 139 64 137 Q63 135 62 138 Q60 140 65 134 Q69 128 69 131 Q68 133 68 132 Q67 130 66 126 Q66 122 64 132 Q63 142 63 150 Q63 158 71 163 Q79 168 88 177 Q96 185 94 187 Q93 189 98 192 Q103 196 116 195 Q129 193 135 182 Q142 170 148 175 Q154 179 157 186 Q160 193 160 195 Q160 198 150 202 Q140 207 138 213 Q135 219 128 220 Q121 221 113 218 Q104 215 99 204 Q94 193 106 183 Q118 172 113 165 Q107 157 117 153 Q127 148 125 139 Q124 130 131 126 Q138 122 128 121 Q117 120 120 112 Q122 104 133 104 Q144 104 148 115 Q152 127 161 131 Q171 136 176 138 Q182 140 179 132 Q176 124 182 125 Q187 126 191 123 Q194 120 182 113 Q170 107 157 114"></path></g>
+<line class="ln dots" x1="212" y1="158" x2="258" y2="158"></line>
+<circle class="accf fb clean" cx="306" cy="158" r="40"></circle>
 </svg>
 <span class="fig">Fig. 03</span>
 <span class="go">Live demo ↗</span>
 </a>
 <div class="placard">
-<p class="cat"><span>No. 03</span><span class="sep"></span><span>Game</span></p>
-<h3 class="ptitle serif">Tic Tac Toe</h3>
-<p class="desc">A responsive React take on the classic game, with score tracking.</p>
-<div class="links"><a class="ulink" href="https://github.com/JiteshDhalwani/Tic-Tac-Toe" target="_blank" rel="noopener noreferrer" aria-label="Tic Tac Toe on GitHub">GitHub ↗</a><a class="ulink" href="https://jazzy-blancmange-dae8dd.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Tic Tac Toe live demo">Live demo ↗</a></div>
+<p class="cat"><span>No. 03</span><span class="sep"></span><span>AI Tool</span></p>
+<h3 class="ptitle serif">ELI5 AI Summaries</h3>
+<p class="desc">Explains complex topics in simple terms, using AI models.</p>
+<div class="links"><a class="ulink" href="https://github.com/JiteshDhalwani/ELI5-AI-Summaries" target="_blank" rel="noopener noreferrer" aria-label="ELI5 AI Summaries on GitHub">GitHub ↗</a><a class="ulink" href="https://superlative-bombolone-5da5d2.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="ELI5 AI Summaries live demo">Live demo ↗</a></div>
 </div>
 </article>
 
